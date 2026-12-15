@@ -1,12 +1,8 @@
 # 👋 Welcome to My GitHub Profile
 
-\<p align="center">
-&#x20; \<img src="./assets/md-sakib-anime.gif" width="100%" alt="MD Sakib Anime Animated Banner"/>
-\</p>
+\<p align="center">   \<img src="./assets/md-sakib-anime.gif" width="100%" alt="MD Sakib Anime Animated Banner"/> \</p>
 
-\<p align="center">
-&#x20; 💻 Aspiring Full Stack Web Developer | 🤖 Machine Learning Enthusiast | 🧩 Problem Solver
-\</p>
+\<p align="center">   💻 Aspiring Full Stack Web Developer | 🤖 Machine Learning Enthusiast | 🧩 Problem Solver \</p>
 
 ### 🚀 About Me
 
@@ -24,6 +20,4 @@
 
 ---
 
-\<p align="center">
-&#x20; ✨ \<i>Thanks for visiting! Let's connect and build something amazing.\</i> ✨
-\</p>
+\<p align="center">   ✨ \<i>Thanks for visiting! Let's connect and build something amazing.\</i> ✨ \</p>
